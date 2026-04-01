@@ -1,0 +1,13 @@
+/polymarket-pipeline.zip
+# Dados
+data/
+*.parquet
+*.db
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
